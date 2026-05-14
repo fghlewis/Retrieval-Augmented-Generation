@@ -1,0 +1,6 @@
+.venv
+.python-version
+archive.zip
+__pycache__/
+explanation.mp4
+uv.lock
